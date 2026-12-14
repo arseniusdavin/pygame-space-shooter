@@ -1,6 +1,8 @@
 # Pygame Space Shooter
 
-A space shooter in Python and Pygame, made for teaching game programming. It has two stages, falling meteors and a boss.
+A space shooter in Python and Pygame. It has two stages, falling meteors and a boss.
+
+I use this project to teach software development.
 
 | Key | Action |
 |---|---|
